@@ -391,27 +391,10 @@ http://localhost:8501
 
 Both services need to be running for the complete application to work.
 
-## Challenge Context
-
-This project was developed as part of the **MODUS Enterprise AI Build Challenge – Assignment 2**.
-
-The project demonstrates practical Enterprise AI engineering through:
-
-* AI application architecture
-* Agent-based processing
-* Web research and evidence retrieval
-* Structured LLM outputs
-* Backend API development
-* Database persistence
-* Interactive business dashboards
-* Reliability and retry mechanisms
-* Explainability
-* Human-in-the-loop considerations
-* Scalability planning
 
 ## Author
 
 **Tushar Patil**
 
 GitHub: https://github.com/Patil-Tushar7
-Project: https://github.com/Patil-Tushar7/Enterprise-Process-Intelligence
+linkedin: https://www.linkedin.com/in/tushar-patil-706651249/
