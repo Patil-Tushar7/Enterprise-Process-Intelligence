@@ -1,0 +1,101 @@
+process_id,process_name,business_function,description
+1,Demand Forecasting,Supply Chain,Forecast future demand for products across stores and channels
+2,Supply Planning,Supply Chain,Plan inventory supply to meet expected customer demand
+3,Supplier Selection,Procurement,Evaluate and select suppliers based on business requirements
+4,Supplier Evaluation,Procurement,Assess supplier performance quality cost reliability and service
+5,Purchase Requisition,Procurement,Request internal approval to purchase goods or services
+6,Purchase Order Processing,Procurement,Create approve and manage purchase orders with suppliers
+7,Contract Management,Procurement,Manage supplier contracts terms renewals and obligations
+8,Supplier Negotiation,Procurement,Negotiate prices terms delivery conditions and service levels
+9,Strategic Sourcing,Procurement,Identify sourcing opportunities and determine procurement strategies
+10,Goods Receiving,Supply Chain,Receive and verify goods delivered to distribution facilities or stores
+11,Inbound Shipment Scheduling,Supply Chain,Schedule supplier deliveries into distribution facilities
+12,Supplier Invoice Matching,Finance,Match supplier invoices against purchase orders and received goods
+13,Supplier Payment Processing,Finance,Process approved payments to suppliers
+14,Procurement Compliance Monitoring,Procurement,Monitor procurement activities against policies and approval requirements
+15,Supply Chain Risk Assessment,Supply Chain,Identify and assess risks affecting product supply and availability
+16,Inventory Replenishment,Inventory,Determine when and how much inventory should be reordered
+17,Safety Stock Planning,Inventory,Determine appropriate inventory buffers to protect against demand and supply uncertainty
+18,Inventory Allocation,Inventory,Allocate available inventory across stores warehouses and sales channels
+19,Stock Counting,Store Operations,Count physical inventory and reconcile it with system records
+20,Cycle Counting,Inventory,Perform periodic inventory counts for selected products
+21,Inventory Accuracy Monitoring,Inventory,Monitor differences between physical and recorded inventory
+22,Warehouse Slotting,Warehousing,Determine optimal storage locations for products in warehouses
+23,Warehouse Picking,Warehousing,Select and retrieve products for customer or store orders
+24,Warehouse Packing,Warehousing,Pack picked products for shipment
+25,Warehouse Putaway,Warehousing,Move received products into appropriate storage locations
+26,Warehouse Labor Planning,Warehousing,Plan warehouse staffing based on workload and operational requirements
+27,Inventory Transfer,Inventory,Transfer products between stores warehouses or locations
+28,Stockout Management,Inventory,Identify and respond to products that are unavailable when needed
+29,Overstock Management,Inventory,Identify and manage excess inventory
+30,Inventory Obsolescence Management,Inventory,Identify products at risk of becoming obsolete or unsellable
+31,Product Receiving at Store,Store Operations,Receive products delivered to retail stores
+32,Store Opening Procedures,Store Operations,Prepare stores for daily operations before opening
+33,Store Closing Procedures,Store Operations,Complete operational activities required when closing stores
+34,Shelf Replenishment,Store Operations,Replenish products on shelves from backroom or storage areas
+35,Planogram Compliance,Store Operations,Ensure products are displayed according to merchandising plans
+36,Store Stock Auditing,Store Operations,Audit store inventory and identify discrepancies
+37,Store Maintenance Management,Store Operations,Identify and coordinate maintenance activities for stores
+38,Store Equipment Monitoring,Store Operations,Monitor operational equipment and identify failures
+39,Store Cleaning Management,Store Operations,Plan and monitor store cleaning activities
+40,Store Security Monitoring,Store Operations,Monitor store security and investigate incidents
+41,Queue Management,Store Operations,Manage customer queues and checkout congestion
+42,Checkout Operations,Store Operations,Process customer purchases at physical checkout points
+43,Self Checkout Monitoring,Store Operations,Monitor and support self-checkout transactions
+44,Store Performance Monitoring,Store Operations,Monitor store operational and commercial performance
+45,New Store Opening Planning,Store Development,Plan activities required to open a new retail location
+46,Ecommerce Order Processing,E-commerce,Process online customer orders from placement through fulfilment
+47,Online Product Catalogue Management,E-commerce,Maintain product information images prices and availability online
+48,Website Search Optimization,E-commerce,Improve product search and discovery on digital channels
+49,Shopping Cart Management,E-commerce,Manage customer shopping carts and abandoned cart activity
+50,Online Order Fulfillment,E-commerce,Fulfill products for online customer orders
+51,Click and Collect Management,E-commerce,Manage customer orders collected from physical stores
+52,Digital Payment Processing,E-commerce,Process and validate digital customer payments
+53,Order Cancellation Processing,E-commerce,Process customer requests to cancel online orders
+54,Online Delivery Tracking,E-commerce,Track delivery status and communicate updates to customers
+55,Ecommerce Returns Processing,E-commerce,Process products returned from online purchases
+56,Customer Segmentation,Customer Management,Group customers according to behaviour characteristics and value
+57,Customer Profile Management,Customer Management,Maintain customer information preferences and interaction history
+58,Customer Loyalty Management,Customer Management,Manage loyalty memberships points rewards and benefits
+59,Customer Churn Analysis,Customer Management,Identify customers who may stop purchasing
+60,Customer Lifetime Value Analysis,Customer Management,Estimate the long-term value of customers
+61,Customer Feedback Analysis,Customer Management,Analyse customer feedback reviews and complaints
+62,Customer Complaint Management,Customer Management,Receive investigate and resolve customer complaints
+63,Customer Service Request Management,Customer Management,Handle customer requests and support cases
+64,Personalized Recommendation Management,Customer Management,Provide personalized product recommendations to customers
+65,Customer Retention Campaign Management,Customer Management,Design and execute activities intended to retain customers
+66,Price Setting,Pricing,Set product prices based on business and market considerations
+67,Dynamic Pricing,Pricing,Adjust product prices according to demand inventory and market conditions
+68,Markdown Optimization,Pricing,Determine discounts for products that need to be sold quickly
+69,Promotion Planning,Marketing,Design promotional offers and campaigns
+70,Promotion Performance Analysis,Marketing,Measure the effectiveness of promotional activities
+71,Coupon Management,Marketing,Create distribute validate and manage customer coupons
+72,Competitive Price Monitoring,Pricing,Monitor competitor pricing and market price changes
+73,Price Elasticity Analysis,Pricing,Analyse how changes in price affect product demand
+74,Assortment Planning,Merchandising,Determine which products should be offered in each store or channel
+75,Product Lifecycle Management,Merchandising,Manage products from introduction through growth maturity and discontinuation
+76,Marketing Campaign Planning,Marketing,Plan marketing campaigns across customer channels
+77,Marketing Audience Selection,Marketing,Select customer audiences for targeted campaigns
+78,Email Campaign Management,Marketing,Create and manage customer email marketing campaigns
+79,Digital Advertising Management,Marketing,Plan and optimize digital advertising activities
+80,Marketing Attribution Analysis,Marketing,Determine how marketing activities contribute to customer conversions
+81,Sales Performance Reporting,Analytics,Generate reports on sales performance across stores products and channels
+82,Customer Analytics,Analytics,Analyse customer behaviour and purchasing patterns
+83,Product Performance Analysis,Analytics,Analyse sales profitability and performance of products
+84,Store Performance Analysis,Analytics,Analyse operational and commercial performance across stores
+85,Financial Forecasting,Finance,Forecast revenue expenses and financial performance
+86,Revenue Reconciliation,Finance,Reconcile sales revenue across systems and financial records
+87,Expense Management,Finance,Track review and control business expenses
+88,Financial Reporting,Finance,Prepare financial reports for management and stakeholders
+89,Fraud Detection,Finance,Identify potentially fraudulent customer or payment transactions
+90,Workforce Scheduling,Human Resources,Create employee schedules based on business staffing requirements
+91,Employee Demand Forecasting,Human Resources,Forecast workforce requirements for stores and operations
+92,Employee Performance Management,Human Resources,Monitor and evaluate employee performance
+93,Employee Training Management,Human Resources,Plan and track employee training and development
+94,Employee Attendance Management,Human Resources,Track employee attendance working hours and absences
+95,Delivery Route Optimization,Logistics,Determine efficient routes for product deliveries
+96,Last Mile Delivery Management,Logistics,Manage final delivery of products to customers
+97,Delivery Capacity Planning,Logistics,Plan delivery capacity based on expected shipment volumes
+98,Delivery Exception Management,Logistics,Identify and resolve delayed failed or problematic deliveries
+99,Reverse Logistics Management,Logistics,Manage movement of returned products through the supply chain
+100,Store Workforce Optimization,Human Resources,Optimize workforce allocation across stores based on operational demand
